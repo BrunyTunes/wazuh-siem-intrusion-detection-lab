@@ -5,6 +5,7 @@
 ![OS](https://shields.io)
 ![Attacker](https://shields.io)
 
+
 ## Executive Summary
 Designed and deployed a three-node virtualized Security Operations Center (SOC) lab using **Wazuh SIEM v4.14.11**, **Kali Linux**, and **Metasploitable3** to simulate, detect, and investigate a multi-stage network intrusion. Across the simulation window, the SIEM ingested **1,193 correlated events**, capturing active network reconnaissance, **328 SSH brute-force authentication attempts**, and unauthorized root scheduled-task persistence via real-time File Integrity Monitoring (FIM).
 
