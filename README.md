@@ -91,9 +91,10 @@ Tuned Wazuh `syscheck` to leverage Linux `inotify` for real-time File Integrity 
 ## 4. Reproducibility Runbook
 
 ### 1. Agent Deployment on Metasploitable3 (`10.0.2.15`)
-```bashwget --no-check-certificate https://wazuh.com
+```bashwget --wget --no-check-certificate https://wazuh.com
 sudo WAZUH_MANAGER='10.0.2.3' WAZUH_AGENT_NAME='Metasploitable3' dpkg -i ./wazuh-agent_4.14.11-1_amd64.deb
 sudo service wazuh-agent start
+```
 
 
 ### 2. Enable Real-Time FIM on `/etc/cron.d`
