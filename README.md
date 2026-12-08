@@ -28,8 +28,6 @@ wazuh-siem-intrusion-detection-lab/
     ├── 02-threat-hunting-dashboard.png
     ├── 03-forensic-document-details.png
     └── 04-fim-cron-persistence.png
-```
-*(Ensure your four captured screenshots are uploaded to the `screenshots/` directory using the exact filenames above so they render below.)*
 
 ---
 
@@ -91,11 +89,10 @@ Tuned Wazuh `syscheck` to leverage Linux `inotify` for real-time File Integrity 
 ## 4. Reproducibility Runbook
 
 ### 1. Agent Deployment on Metasploitable3 (`10.0.2.15`)
-```bash
-wget --no-check-certificate https://wazuh.com
+```bashwget --no-check-certificate https://wazuh.com
 sudo WAZUH_MANAGER='10.0.2.3' WAZUH_AGENT_NAME='Metasploitable3' dpkg -i ./wazuh-agent_4.14.11-1_amd64.deb
 sudo service wazuh-agent start
-```
+
 
 ### 2. Enable Real-Time FIM on `/etc/cron.d`
 ```bash
