@@ -20,6 +20,7 @@ The environment runs on an isolated VirtualBox NAT Network (`10.0.2.0/24`) with 
 | **Adversary Host** | `kali` (Kali Linux 2026.2) | `10.0.2.4` | 4 GB RAM, 2 vCPUs; executed Nmap enumeration, Hydra SSH brute-force, and simulated cron persistence |
 
 ### Repository Structure
+
 ```text
 wazuh-siem-intrusion-detection-lab/
 ├── README.md
@@ -28,6 +29,7 @@ wazuh-siem-intrusion-detection-lab/
     ├── 02-threat-hunting-dashboard.png
     ├── 03-forensic-document-details.png
     └── 04-fim-cron-persistence.png
+```
 
 ---
 
