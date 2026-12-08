@@ -58,7 +58,7 @@ The adversary simulation progressed through reconnaissance, credential access, a
 Inspection of the alert document details (`_index: wazuh-alerts-4.x-2026.12.08`) confirmed the source IP, target UID, and PAM authentication failure burst:
 
 ```text
-Dec  8 01:44:59 metasploitable3-ub1404 sshd[6152]: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.2.4 user=root
+Dec  8 01:44:59 metasploitable3-ub1404 sshd: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.2.4 user=root
 ```
 * **Log Source:** `/var/log/auth.log`
 * **Source IP:** `10.0.2.4` (Kali Adversary Host)
